@@ -2,6 +2,7 @@
 .env
 
 # Go
+backend/server
 backend/tmp/
 backend/vendor/
 
